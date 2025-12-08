@@ -1,4 +1,3 @@
-// bonus-login.js
 const readline = require('readline');
 
 class LoginError_3121 extends Error {
